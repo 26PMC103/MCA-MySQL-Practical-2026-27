@@ -5,7 +5,7 @@ Session      : Day 02 - Database design and Implementation
 Topic        : Insert values
 Purpose      : Insert values into tables department, doctor, patient, appointment
 Author       : Adithya S Kumar
-Date         : 12-12-2026
+Date         : 6-12-2026
 --------------------------------------------------
 */
 
