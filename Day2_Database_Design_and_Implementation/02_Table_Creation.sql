@@ -5,7 +5,7 @@ Session      : Day 02 - Database design and Implementation
 Topic        : Create tables
 Purpose      : Create tables department, doctor, patient and appointment
 Author       : Adithya S Kumar
-Date         : 12-12-2026
+Date         : 6-12-2026
 --------------------------------------------------
 */
 -- Use the Database
