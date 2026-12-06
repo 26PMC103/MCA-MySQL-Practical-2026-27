@@ -16,11 +16,11 @@ and practical exercises in MySQL.
 
 | Session | Topic | Status |
 |---------|-------|--------|
-| 01 | MySQL Basics and Constraints | Completed |
-| 02 | DML Commands | Pending |
-| 03 | SELECT Queries | Pending |
-| 04 | SQL Operators | Pending |
-| 05 | Aggregate Functions | Pending |
+| Day01 | MySQL Basics and Constraints | Completed |
+| Day02 | DML Commands | Pending |
+| Day03 | SELECT Queries | Pending |
+| Day04 | SQL Operators | Pending |
+| Day05 | Aggregate Functions | Pending |
 
 ## Learning Evidence
 
