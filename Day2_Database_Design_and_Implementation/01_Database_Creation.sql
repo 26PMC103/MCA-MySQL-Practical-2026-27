@@ -5,7 +5,7 @@ Session      : Day 02 - Database design and Implementation
 Topic        : Create database
 Purpose      : Create and select database citycare_db
 Author       : Adithya S Kumar
-Date         : 12-12-2026
+Date         : 6-12-2026
 --------------------------------------------------
 */
 -- Create a Database citycare 
