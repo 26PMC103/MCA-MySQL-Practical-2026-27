@@ -40,7 +40,7 @@
 ![Activity 12](Screenshot/Activity12-Using%20In.png)
 
 ## Activity 13 – Using ALL and Subquery
-![Activity 13](Screenshot/Activity13-Using_All_A_Subquery.png)
+![Activity 13](Screenshot/Activity13-Using_All_With_A_Subquery.png)
 
 ## Activity 14 – Using LIKE
 ![Activity 14](Screenshot/Activity14-Using_Like.png)
@@ -52,7 +52,7 @@
 ![Activity 17](Screenshot/Activity17-Using_Or.png)
 
 ## Activity 18 – Using NOT
-![Activity 18](screenshots/Activity18-Using_Not.png)
+![Activity 18](Screenshot/Activity18-Using_Not.png)
 
 ## Activity 19 – Combining Logical Operators
-![Activity 19](screenshots/Activity19-Combining_Logical_Operators.png)
+![Activity 19](Screenshot/Activity19-Combining_Logical_Operators.png)
