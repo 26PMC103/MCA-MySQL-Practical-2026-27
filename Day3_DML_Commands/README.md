@@ -4,7 +4,7 @@
 ![Create Table](screenshots/Create Table.png)
 
 ## Activity 1 – Insert Record
-![Activity 1](screenshots/Activity1_Insert_Record.png)
+![Activity 1](Screenshot/Activity1_Insert_Record.png)
 
 ## Activity 2 – Update Record
 ![Activity 2](screenshots/Activity2_Update_Record.png)
