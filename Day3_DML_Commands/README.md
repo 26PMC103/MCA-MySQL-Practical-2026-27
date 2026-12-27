@@ -1,7 +1,7 @@
 # MySQL Practical Screenshots
 
 ## Create Table
-![Create Table](Screenshot/Create Table.png)
+![Create Table](Screenshot/Create%20Table.png)
 
 ## Activity 1 – Insert Record
 ![Activity 1](Screenshot/Activity1_Insert_Record.png)
@@ -37,7 +37,7 @@
 ![Activity 11](Screenshot/Activity11-Using_Between.png)
 
 ## Activity 12 – Using IN
-![Activity 12](Screenshot/Activity12-Using_In.png)
+![Activity 12](Screenshot/Activity12-Using%20In.png)
 
 ## Activity 13 – Using ALL and Subquery
 ![Activity 13](Screenshot/Activity13-Using_All_A_Subquery.png)
